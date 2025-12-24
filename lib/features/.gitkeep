@@ -1,0 +1,2 @@
+# Features will be added here following Clean Architecture structure
+# Each feature folder will contain: data, domain, and presentation layers
